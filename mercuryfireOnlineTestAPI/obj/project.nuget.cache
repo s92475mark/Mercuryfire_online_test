@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "Gx18LEOqQRk=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\79247\\Desktop\\Theo\\python_projects\\mercuryfire_online_test\\mercuryfireOnlineTestAPI\\mercuryfireOnlineTestAPI.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\79247\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.3\\microsoft.aspnetcore.openapi.10.0.3.nupkg.sha512",
+    "C:\\Users\\79247\\.nuget\\packages\\microsoft.openapi\\2.0.0\\microsoft.openapi.2.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
